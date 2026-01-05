@@ -1,0 +1,161 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+   background: linear-gradient(135deg, #f0f4f8, #d9e2ec);
+  color: #333;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: #0b3d91; /* nice dark blue */
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.navbar a:hover {
+  color: #f0a500; /* highlight on hover */
+}
+
+.section {
+  padding: 80px 30px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.project {
+  margin-bottom: 30px;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.skills li {
+  background: #0b3d91;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 25px;
+  margin: 5px 5px 5px 0;
+  display: inline-block;
+  transition: background 0.3s;
+}
+
+.skills li:hover {
+  background: #f0a500;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: #555;
+  transition: color 0.3s;
+}
+
+section p:hover {
+  color: #0b3d91;
+}
+
+/* ===== Dark Mode ===== */
+body.dark-mode {
+  background: #121212;
+  color: #e0e0e0;
+}
+
+body.dark-mode .navbar {
+  background: #1f1f1f;
+  color: #e0e0e0;
+  box-shadow: 0 2px 8px rgba(255,255,255,0.1);
+}
+
+body.dark-mode .navbar a {
+  color: #e0e0e0;
+}
+
+body.dark-mode .navbar a:hover {
+  color: #f0a500;
+}
+
+body.dark-mode .project {
+  background: #1f1f1f;
+  color: #e0e0e0;
+  box-shadow: 0 4px 10px rgba(255,255,255,0.05);
+}
+
+body.dark-mode .skills li {
+  background: #333;
+  color: #fff;
+}
+
+body.dark-mode .skills li:hover {
+  background: #f0a500;
+}
+
+body.dark-mode section p {
+  color: #ccc;
+}
+
+body.dark-mode section p:hover {
+  color: #f0a500;
+}
+
+/* Toggle container */
+.toggle-switch {
+  width: 50px;
+  height: 25px;
+  background: #f0a500;
+  border-radius: 25px;
+  position: relative;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+/* The circle */
+.toggle-switch .switch {
+  width: 21px;
+  height: 21px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  transition: left 0.3s, background 0.3s;
+}
+
+/* Active dark mode */
+.toggle-switch .switch.active {
+  left: 27px; /* move to right */
+  background: #121212;
+}
+
+/* Dark mode background for switch */
+body.dark-mode .toggle-switch {
+  background: #333;
+}
